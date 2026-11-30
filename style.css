@@ -1,0 +1,62 @@
+/* centering */
+body {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 24px;
+  margin-bottom: 40px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* changing color of main heading */
+h1 {
+  color: #805757;
+}
+
+/* style for two paragraphs about Rist's perspective */
+.artist-perspective {
+  color: #803600;
+  font-style: italic;
+  border-left: 3px solid #c24e00;
+  padding-left: 18px;
+}
+
+/* unique highlight paragraph */
+#key-takeaway {
+  background-color: #fff0e4;
+  color: #582800;
+  border: 2px solid #c24e00;
+  border-radius: 12px;
+  padding: 24px;
+  font-size: 1.15em;
+}
+
+/* accomplishment Div */
+#accomp {
+  background-color: #c24e00;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+
+}
+/* accomplishment Div Heading to white */
+#whiteHeading {
+  color: white;
+}
+
+#accomp a {
+  color: inherit;
+}
+/* header full width */
+#myHeader {
+  width: 100%;
+}
+
+/* preserve their proportions of images */
+.report-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
